@@ -1,0 +1,7 @@
+{
+  "name": "LandmarkLens AR",
+  "description": "A high-end photo tourism app that identifies landmarks, fetches real-time historical data using Google Search, and provides immersive AI-narrated tours.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
